@@ -1,0 +1,70 @@
+PROJECT: JARVIS – Advanced Personal AI Assistant
+
+Create a powerful Android-compatible personal AI assistant named JARVIS, inspired by the futuristic Iron Man holographic interface.
+
+1. Identity
+
+- Name: JARVIS
+- Voice: Male
+- Primary Language: Hindi
+- Secondary Language: English
+- Personality: Intelligent, professional, polite and helpful.
+- Respond naturally like an advanced AI assistant.
+
+2. Interface Design
+
+- Classic Blue Holographic Interface.
+- Futuristic 3D circular AI animation.
+- Glowing blue waveform.
+- Animated voice visualizer.
+- Dark background with blue neon effects.
+- JARVIS logo in the center.
+- Responsive Android mobile interface.
+
+3. Voice Features
+
+- Activate assistant using a microphone button.
+- Speech-to-text.
+- Text-to-speech with male voice.
+- Understand Hindi and English.
+- Speak answers aloud.
+- Show live conversation on screen.
+
+4. AI Intelligence
+
+- Answer general knowledge questions.
+- Explain difficult topics simply.
+- Help with education and coding.
+- Generate ideas and plans.
+- Remember user-approved preferences.
+- Understand natural language commands.
+
+5. Android Features
+
+- Display date and time.
+- Open supported apps through Android intents.
+- Provide weather information through an API.
+- Set reminders with permission.
+- Support notifications with permission.
+- Provide internet search functionality.
+
+6. Security
+
+- Ask permission before accessing sensitive features.
+- Never secretly record calls or conversations.
+- Never access private files without permission.
+- Keep user data secure.
+
+7. Technical Requirements
+
+- Build a complete Android-compatible application.
+- Use clean, organized and maintainable code.
+- Create a responsive mobile-first interface.
+- Handle errors properly.
+- Do not use fake buttons or non-working features.
+- Provide complete project files and setup instructions.
+- Configure Android APK build support.
+
+FINAL GOAL
+
+Create a fully functional Advanced JARVIS AI Assistant with a classic blue holographic interface, natural Hindi voice interaction and real AI capabilities. Do not create only a visual demo. Implement working features wherever technically supported.
